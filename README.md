@@ -95,6 +95,10 @@ See the Face Recognition SDKs in the related repositories below, or the [hosted 
 |---|---|
 | Face recognition + liveness (Flutter) | [Face-Recognition-SDK-Flutter](https://github.com/FaceOnLive/Face-Recognition-SDK-Flutter) |
 | ID card, passport & driver license OCR (with document liveness) (Flutter) | [ID-Card-Passport-Recognition-SDK-Flutter](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Flutter) |
+| Face attendance system (open source) | [face-attendance-system](https://github.com/FaceOnLive/face-attendance-system) |
+| Face access control (open source) | [face-access-control](https://github.com/FaceOnLive/face-access-control) |
+| Python client for the Identity Hub API | [faceonlive-python](https://github.com/FaceOnLive/faceonlive-python) |
+| eKYC, liveness and ID verification guides | [kyc-guides](https://github.com/FaceOnLive/kyc-guides) |
 | Identity verification for AI agents (MCP) | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) |
 
 **Next step:** [read the Flutter docs](https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=readme&utm_campaign=Face-Attendance-App-Flutter#fr-flutter) or [request a trial](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Attendance-App-Flutter).
